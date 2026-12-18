@@ -4,11 +4,11 @@
 
 ## Tải về
 
-Bản mới nhất: **0.2.5**. Xem mọi phiên bản ở trang Releases: https://github.com/Trungdung1235/powerpoint-ai-studio/releases/latest
+Bản mới nhất: **0.2.6**. Xem mọi phiên bản ở trang Releases: https://github.com/Trungdung1235/powerpoint-ai-studio/releases/latest
 
-**Bản cài đặt** (khuyên dùng, tự cập nhật): https://github.com/Trungdung1235/powerpoint-ai-studio/releases/download/v0.2.5/PowerPoint-AI-Studio-Setup-0.2.5.exe
+**Bản cài đặt** (khuyên dùng, tự cập nhật): https://github.com/Trungdung1235/powerpoint-ai-studio/releases/download/v0.2.6/PowerPoint-AI-Studio-Setup-0.2.6.exe
 
-**Bản portable** (chạy không cần cài, không tự cập nhật): https://github.com/Trungdung1235/powerpoint-ai-studio/releases/download/v0.2.5/PowerPoint-AI-Studio-0.2.5-portable.exe
+**Bản portable** (chạy không cần cài, không tự cập nhật): https://github.com/Trungdung1235/powerpoint-ai-studio/releases/download/v0.2.6/PowerPoint-AI-Studio-0.2.6-portable.exe
 
 Đã cài từ bản 0.2.0 trở lên thì không cần tải lại: mở ứng dụng là tự tải bản mới, bấm *Khởi động lại và cập nhật* để cài. Dữ liệu giữ nguyên.
 
